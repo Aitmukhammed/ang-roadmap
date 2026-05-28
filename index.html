@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angular Roadmap — путь от нуля до прод</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="wrap">
+    <header>
+        <span class="badge"><span class="dot"></span>Interactive Learning Path · 2026</span>
+        <h1>Дорожная карта<br><span class="ng">Angular</span></h1>
+        <p class="sub">15 последовательных этапов по структуре roadmap.sh — от фундамента до продакшена. Отмечай пройденное, прогресс сохраняется в браузере.</p>
+    </header>
+</div>
+
+<div class="progress-shell">
+    <div class="wrap">
+        <div class="progress-inner">
+            <div class="pbar"><div class="pfill" id="pfill"></div></div>
+            <span class="pcount"><b id="pdone">0</b>/<span id="ptotal">11</span> этапов</span>
+            <button class="reset" id="reset">сбросить</button>
+        </div>
+    </div>
+</div>
+
+<main>
+    <div class="wrap">
+        <div class="timeline" id="timeline"></div>
+
+        <div class="finish">
+            <h3>🚀 Готов к продакшену</h3>
+            <p>Пройдя все этапы, ты сможешь строить production-ready приложения на Angular. Главный источник правды — официальная документация <a href="https://angular.dev" target="_blank" rel="noopener">angular.dev</a>. Учись через практику: код > теория.</p>
+        </div>
+    </div>
+</main>
+
+<footer>built for learning · angular.ts roadmap</footer>
+
+<script src="./index.js"></script>
+</body>
+</html>
